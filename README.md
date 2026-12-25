@@ -5,6 +5,4 @@ Group repository for the Advanced Programming course project, A.Y. 2026/2027.
 
 ## Sections
 ### Admiralty
-Two main components:
-![message](./support/message.png)
-![round](./support/round.png)
+## Chart
