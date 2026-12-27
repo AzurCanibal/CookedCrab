@@ -1,5 +1,11 @@
 [workspace]
-members = [".", "crates/admiralty", "crates/cartographer", "crates/chart", "crates/cookedcrab_ship"]
+members = [
+    ".",
+    "src/crates/admiralty",
+    "src/crates/cartographer",
+    "src/crates/chart",
+    "src/crates/cookedcrab_ship",
+]
 resolver = "3"
 
 [workspace.dependencies]
@@ -21,12 +27,12 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-admiralty = { version = "0.1.0", path = "crates/admiralty" }
-cartographer = { version = "0.1.0", path = "crates/cartographer" }
-chart = { version = "0.1.0", path = "crates/chart" }
+admiralty = { version = "0.1.0", path = "src/crates/admiralty" }
+cartographer = { version = "0.1.0", path = "src/crates/cartographer" }
+chart = { version = "0.1.0", path = "src/crates/chart" }
+cookedcrab_ship = { version = "0.1.0", path = "src/crates/cookedcrab_ship" }
 clues.workspace = true
 conformance.workspace = true
-cookedcrab_ship = { version = "0.1.0", path = "crates/cookedcrab_ship" }
 geometry.workspace = true
 islandtrait.workspace = true
 logging.workspace = true
