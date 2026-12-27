@@ -1,0 +1,17 @@
+[package]
+name = "chart"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clues.workspace = true
+geometry.workspace = true
+islandtrait.workspace = true
+logging.workspace = true
+messages.workspace = true
+shared.workspace = true
+views.workspace = true
+wind.workspace = true
+
+[dev-dependencies]
+conformance.workspace = true

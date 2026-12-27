@@ -1,9 +1,8 @@
-[package]
-name = "tresure_hunt"
-version = "0.1.0"
-edition = "2024"
+[workspace]
+members = [".", "crates/admiralty", "crates/cartographer", "crates/chart", "crates/cookedcrab_ship"]
+resolver = "3"
 
-[dependencies]
+[workspace.dependencies]
 clues = { package = "ap-2026-common-code-clues", git = "https://github.com/SharedCode-UniTn-AP-2026/Common_Code-AP_2026.git", version = "0.1.0" }
 conformance = { package = "ap-2026-common-code-conformance", git = "https://github.com/SharedCode-UniTn-AP-2026/Common_Code-AP_2026.git", version = "0.1.0" }
 geometry = { package = "ap-2026-common-code-geometry", git = "https://github.com/SharedCode-UniTn-AP-2026/Common_Code-AP_2026.git", version = "0.1.0" }
@@ -14,3 +13,25 @@ shared = { package = "ap-2026-common-code-shared", git = "https://github.com/Sha
 shiptrait = { package = "ap-2026-common-code-shiptrait", git = "https://github.com/SharedCode-UniTn-AP-2026/Common_Code-AP_2026.git", version = "0.1.0" }
 views = { package = "ap-2026-common-code-views", git = "https://github.com/SharedCode-UniTn-AP-2026/Common_Code-AP_2026.git", version = "0.1.0" }
 wind = { package = "ap-2026-common-code-wind", git = "https://github.com/SharedCode-UniTn-AP-2026/Common_Code-AP_2026.git", version = "0.1.0" }
+crossbeam-channel = "0.5"
+
+[package]
+name = "tresure_hunt"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+admiralty = { version = "0.1.0", path = "crates/admiralty" }
+cartographer = { version = "0.1.0", path = "crates/cartographer" }
+chart = { version = "0.1.0", path = "crates/chart" }
+clues.workspace = true
+conformance.workspace = true
+cookedcrab_ship = { version = "0.1.0", path = "crates/cookedcrab_ship" }
+geometry.workspace = true
+islandtrait.workspace = true
+logging.workspace = true
+messages.workspace = true
+shared.workspace = true
+shiptrait.workspace = true
+views.workspace = true
+wind.workspace = true
